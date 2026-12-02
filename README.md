@@ -1,6 +1,6 @@
 # Inspecciones sanitarias de establecimientos de alimentos en Chicago
 
-**Proyecto final — Bases de Datos (COM-12101-001), Primavera 2026**
+**Proyecto final — Bases de Datos (COM-12101-002), Otoño 2026**
 
 Autora: **Giovanna del Rosario Rodríguez Carrillo**
 
