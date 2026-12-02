@@ -1,0 +1,14 @@
+# El CSV original pesa cientos de MB: no se versiona, se descarga (ver README)
+data/*.csv
+data/*.zip
+
+# Archivos del sistema / editores
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+api/.venv/
+.venv/

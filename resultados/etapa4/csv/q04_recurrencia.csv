@@ -1,0 +1,4 @@
+condicion,inspecciones,fallas,tasa_falla_pct,ic95_inf_pct,ic95_sup_pct,riesgo_relativo
+primera rutina del negocio,26797,6371,23.78,23.27,24.28,1.18
+rutina anterior: FAIL,22826,6874,30.11,29.52,30.71,1.49
+rutina anterior: PASS / PASS W/ CONDITIONS,83532,16886,20.22,19.94,20.49,1.00
