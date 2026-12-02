@@ -2,7 +2,8 @@
 
 # **Proyecto final — Bases de Datos (COM-12101-002), Otoño 2026**
 
-# Autora: **Giovanna del Rosario Rodríguez Carrillo    Clave única: 000224103**
+# Autora: **Giovanna del Rosario Rodríguez Carrillo**    
+# **Clave única: 000224103**
 
 Repositorio: <https://github.com/giovannarc2005-arch/An-lisis-de-datos-de-Restaurantes>
 
